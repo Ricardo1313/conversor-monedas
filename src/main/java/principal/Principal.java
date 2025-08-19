@@ -29,7 +29,7 @@ public class Principal {
             opcion = lectura.nextInt();
 
             if (opcion == 7) {
-                System.out.println("Gracias por usar el conversor. ¡Hasta pronto!");
+                System.out.println("Gracias por usar el conversor. ¡Hasta luego!");
                 break;
             }
 
